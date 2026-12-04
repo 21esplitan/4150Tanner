@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Privacy by design: the page may load only its own files and may not make ANY network request. -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data: blob:; connect-src 'none'; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'; worker-src 'self'; manifest-src 'self'">
+  <meta name="referrer" content="no-referrer">
+  <title>CleanCar Site Financial Analysis</title>
+  <meta name="description" content="Cost of capital, three-statement forecast and working capital for a CleanCar site. Runs entirely in your browser.">
+  <meta name="theme-color" content="#0e3d7e">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <link rel="stylesheet" href="css/app.css">
+  <script src="vendor/xlsx.full.min.js" defer></script>
+  <script type="module" src="js/app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="top">
+    <div class="brand">
+      <img src="icons/icon.svg" alt="" width="32" height="32">
+      <div><h1>CleanCar Site Financial Analysis</h1><span id="filename" class="filename"></span></div>
+    </div>
+    <div class="actions">
+      <button type="button" id="btn-install" hidden>Install app</button>
+      <button type="button" id="btn-open" class="needs-data">Open another file</button>
+      <button type="button" id="btn-csv" class="needs-data">Export CSV</button>
+      <button type="button" id="btn-print" class="needs-data">Print</button>
+      <button type="button" id="btn-clear" class="needs-data danger">Clear</button>
+    </div>
+  </header>
+  <nav aria-label="Screens" class="needs-data">
+    <a href="#overview">Overview</a>
+    <a href="#wacc">Cost of capital <small>LO1</small></a>
+    <a href="#forecast">Forecast <small>LO2</small></a>
+    <a href="#wc">Working capital <small>LO3</small></a>
+    <a href="#notes">Data &amp; notes</a>
+  </nav>
+  <main id="main" tabindex="-1"></main>
+  <footer>
+    <p>FIN 4150 Corporate Finance, Utah Tech University · Team 6: Tanner Esplin, Deacon Colwell, Jacob Ostler, Wade Phillips · Educational analysis, unaudited. Your file is processed only in this browser.</p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,9 @@
+# Client workbooks are confidential: never commit a real .xlsx.
+*.xlsx
+*.xlsm
+*.xls
+~$*
+!samples/next-year-sample.xlsx
+node_modules/
+.DS_Store
+*.log

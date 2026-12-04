@@ -1,0 +1,12 @@
+{
+  "name": "cleancar-financial-analysis",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "FIN 4150 Team 6 - CleanCar site financial analysis PWA (runs entirely in the browser)",
+  "scripts": {
+    "serve": "python3 -m http.server 8080",
+    "test": "node tests/run-tests.mjs",
+    "make-test-workbook": "node scripts/make-test-workbook.mjs tests/fixtures/next-year-sample.xlsx"
+  }
+}
